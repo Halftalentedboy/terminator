@@ -1,0 +1,38 @@
+{
+  "name": "earth-wallpaper",
+  "version": "1.0.0",
+  "description": "地球光照壁纸",
+  "main": "main-electron.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [
+    "earth",
+    "wallpaper",
+    "threejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.earth.wallpaper",
+    "productName": "地球光照壁纸",
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "../地球.ico"
+    },
+    "files": [
+      "index.html",
+      "main.js",
+      "main-electron.js",
+      "assets/**/*"
+    ]
+  }
+}

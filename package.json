@@ -1,0 +1,13 @@
+{
+  "name": "earth-simulation",
+  "version": "1.0.3",
+  "main": "main-electron.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder build"
+  },
+  "devDependencies": {
+    "electron": "^25.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
