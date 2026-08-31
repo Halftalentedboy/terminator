@@ -2,7 +2,6 @@
 
 > 一个用 **Three.js + Electron** 实现的地球实时昼夜分布可视化：精致贴图与渲染，可切换日期与经纬，既是数据可视化作品，也是可运行的桌面应用。
 
-![Type](https://img.shields.io/badge/Type-Interview%20Portfolio-9cf)
 ![Frontend](https://img.shields.io/badge/Frontend-JavaScript%20%2F%20Three.js-orange?logo=javascript)
 ![Stack](https://img.shields.io/badge/Stack-Electron-blue)
 ![Privacy](https://img.shields.io/badge/Privacy-%E6%9C%AC%E5%9C%B0%E8%BF%90%E8%A1%8C-success)
@@ -11,7 +10,7 @@
 
 ## 📌 项目简介
 
-用 Three.js 渲染地球，实时呈现昼夜分界与光照变化，配合高精度贴图；可桌面端 Electron 打包运行，也可以纯网页打开。对应本人在**数据可视化 / 地理信息**方向的实践。
+用 Three.js 渲染地球，实时呈现昼夜分界与光照变化，配合高精度贴图；可桌面端 Electron 打包运行，也可以纯网页打开。是**数据可视化 / 地理信息**方向的实战作品。
 
 ## ✨ 核心亮点
 
@@ -45,9 +44,3 @@ npm start          # 由 main-electron.js 启动
 ## 🔒 隐私与安全
 
 - 本地运行，无数据上传、无账号体系。
-
-## 👤 关于本仓库
-
-本仓库是 **Auther-sudo** 的面试作品集之一，展示**三维数据可视化 + 桌面应用打包**能力。
-
-> 欢迎在 GitHub 主页查看更多作品：[@Auther-sudo](https://github.com/Auther-sudo)
